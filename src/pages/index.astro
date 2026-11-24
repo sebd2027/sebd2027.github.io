@@ -1,6 +1,7 @@
 ---
 import { Image } from "astro:assets";
-import harbour from "../assets/otranto-harbour.jpg";
+import splash from "../assets/otranto.jpg";
+import logo from "../assets/SEBD_2027_logo.png";
 import DeadlineList from "../components/DeadlineList.astro";
 import TesseraBand from "../components/TesseraBand.astro";
 import { conference, sponsors, venue } from "../data";
@@ -20,7 +21,7 @@ const lead = `${name} meets in ${venue.address.city}, ${venue.address.region}, a
 <BaseLayout title={name} description={conference.summary} home>
 	<section class="cover" aria-labelledby="hero-title">
 		<Image
-			src={harbour}
+			src={splash}
 			alt={otranto.imageAlt}
 			widths={[768, 1280, 1920]}
 			sizes="100vw"
@@ -31,7 +32,14 @@ const lead = `${name} meets in ${venue.address.city}, ${venue.address.region}, a
 		/>
 		<div class="cover-copy hero-enter">
 			<h1 id="hero-title">
-				<span class="cover-brand">{brand}</span>
+				<Image
+					src={logo}
+					alt={brand}
+					widths={[480, 800, 1200]}
+					sizes="(min-width: 44rem) 28rem, 85vw"
+					class="cover-logo"
+					loading="eager"
+				/>
 				<span class="cover-series">{name}</span>
 			</h1>
 			<p class="date-line">{when}</p>
@@ -83,8 +91,15 @@ const lead = `${name} meets in ${venue.address.city}, ${venue.address.region}, a
 		</section>
 	</div>
 
-	<p slot="credit" class="photo-credit">
-		Cover photo by <a href={otranto.creditSourceUrl}>{otranto.creditName}</a>, Wikimedia Commons,{" "}
-		<a href={otranto.creditLicenseUrl} rel="license">{otranto.creditLicense}</a>.
-	</p>
+	{
+		otranto.creditName && (
+			<p slot="credit" class="photo-credit">
+				Cover photo by <a href={otranto.creditSourceUrl}>{otranto.creditName}</a>, Wikimedia Commons,{" "}
+				<a href={otranto.creditLicenseUrl} rel="license">
+					{otranto.creditLicense}
+				</a>
+				.
+			</p>
+		)
+	}
 </BaseLayout>

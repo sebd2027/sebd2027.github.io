@@ -1,10 +1,10 @@
 ---
 import { Image } from "astro:assets";
 import type { ImageMetadata } from "astro";
-import harbour from "../assets/otranto-harbour.jpg";
+import splash from "../assets/otranto.jpg";
 import mosaic from "../assets/otranto-mosaic.jpg";
 import castle from "../assets/otranto-castle.jpg";
-import lakes from "../assets/alimini-lakes.jpg";
+import lakes from "../assets/baia-dei-turchi.jpg";
 import lecce from "../assets/lecce-duomo.jpg";
 import PhotoCredit from "../components/PhotoCredit.astro";
 import { Content as Intro, frontmatter as city } from "../content/otranto.md";
@@ -17,10 +17,10 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 interface Credit {
 	title: string;
 	imageAlt: string;
-	creditName: string;
-	creditLicense: string;
-	creditLicenseUrl: string;
-	creditSourceUrl: string;
+	creditName?: string;
+	creditLicense?: string;
+	creditLicenseUrl?: string;
+	creditSourceUrl?: string;
 }
 
 interface Section {
@@ -44,7 +44,7 @@ const sections: Section[] = [
 <BaseLayout title={city.title} description="The historic center, cathedral, castle, Alimini lakes, and Lecce." bleed>
 	<section class="place-hero" aria-labelledby="city-title">
 		<Image
-			src={harbour}
+			src={splash}
 			alt={city.imageAlt}
 			widths={[768, 1280, 1920]}
 			sizes="100vw"
@@ -79,14 +79,16 @@ const sections: Section[] = [
 							class="place-photo"
 							loading="lazy"
 						/>
-						<figcaption>
-							<PhotoCredit
-								name={meta.creditName}
-								sourceUrl={meta.creditSourceUrl}
-								license={meta.creditLicense}
-								licenseUrl={meta.creditLicenseUrl}
-							/>
-						</figcaption>
+						{meta.creditName && (
+							<figcaption>
+								<PhotoCredit
+									name={meta.creditName}
+									sourceUrl={meta.creditSourceUrl}
+									license={meta.creditLicense}
+									licenseUrl={meta.creditLicenseUrl}
+								/>
+							</figcaption>
+						)}
 					</figure>
 					<h2 id={sectionId(meta.title)}>{meta.title}</h2>
 					<Content />

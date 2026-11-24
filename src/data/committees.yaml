@@ -20,8 +20,10 @@
 - id: doctoral-consortium-chairs
   name: Doctoral consortium chairs
   members:
-    - name: To be announced
-      affiliation: Affiliation to be announced
+    - name: Tommaso Di Noia
+      affiliation: Polytechnic University of Bari
+    - name: Marco Patella
+      affiliation: University of Bologna
 - id: publicity-web-chairs
   name: Publicity and web chairs
   members:

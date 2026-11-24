@@ -1,4 +1,6 @@
 ---
+import { Image } from "astro:assets";
+import logo from "../assets/SEBD_2027_logo.png";
 import { conference } from "../data";
 import { brandLabel } from "../lib/format";
 import { sitePath } from "../lib/paths";
@@ -26,8 +28,8 @@ const brand = brandLabel(conference.shortName, conference.dates.start);
 		>
 			<Icon name="menu" />
 		</button>
-		<a href={sitePath("")} class="state-layer inline-flex min-h-12 items-center rounded-full px-3 font-medium">
-			{brand}
+		<a href={sitePath("")} class="brand-link state-layer inline-flex min-h-12 items-center rounded-xl px-1">
+			<Image src={logo} alt={brand} width={240} densities={[1, 2]} class="brand-logo" />
 		</a>
 		<nav aria-label="Primary" class="ms-auto hidden min-w-0 lg:block">
 			<SiteNav variant="bar" />
