@@ -1,27 +1,53 @@
-# Temi e tipi di contributo. Limiti di pagina, template e URL di submission
-# si aggiornano qui. Le scadenze stanno solo in dates.yaml.
+# Temi e tipi di contributo, limiti di pagina e URL di submission.
+# I testi lunghi sono in src/content/call*.md. Le scadenze stanno solo in dates.yaml.
 
+topicsIntro: "The symposium covers a broad range of topics, including traditional database management and new challenges for data management in any possible domain. Suggested topics include (but are not limited to) the following:"
 topics:
-  - Query processing and optimization
-  - Transaction processing and recovery
-  - Data integration and heterogeneous sources
-  - Data quality, uncertainty, and provenance
-  - Graph data and knowledge graphs
-  - Data mining and knowledge discovery
-  - Data management for machine learning
-  - Privacy, security, and access control
-  - Distributed, cloud, and scientific data
-  - Natural-language and interactive access to data
+  - Big Data management
+  - Smart Computing data management
+  - Data integration, Heterogeneous and Federated Databases
+  - Data mining, knowledge discovery, information extraction
+  - Data-centric AI
+  - Data provenance, publishing, and citation
+  - Data visualization
+  - Data warehousing
+  - Distributed and parallel databases
+  - Grid, peer-to-peer databases and Cloud Computing
+  - Incompleteness, inconsistency, and uncertainty in databases
+  - Vector databases and similarity search
+  - Keyword-based and natural language access to structured data
+  - Integrating Generative/Agentic AI with databases and supporting services
+  - Knowledge representation and reasoning
+  - Ontology-based data management
+  - Privacy, security, and trust management
+  - Query processing and optimization, approximate query answering
+  - Real-time, embedded, sensor, and mobile databases
+  - Scientific and Statistical Databases
+  - Semantic Web and Open Linked Data
+  - Social networks and Graph databases
+  - Transaction and workflow management
+  - Interoperability and Web services
+  - Responsible/sustainable data management
+submissionIntro: SEBD 2027 invites research, industry, application contributions, and software demonstration submissions. Regular papers presenting original work are solicited. Moreover, discussion papers containing descriptions of results already published are also welcomed. There are three submission formats.
 tracks:
   - id: regular
     name: Regular papers
-    text: Original research on database systems and their applications. A submission should not be under review for another publication.
+    length: Up to 12 pages + references
+    text: Original research works. Regular papers must be original and not simultaneously submitted to another journal or conference.
   - id: discussion
     name: Discussion papers
-    text: Experience reports, early ideas, and extended abstracts of work published recently.
+    length: Up to 8 pages + references
+    text: Results and ideas of interest to the SEBD audience, including extended abstracts of recent authors' publications, papers currently under submission, position papers, system and application descriptions, and presentations of preliminary results.
   - id: doctoral
-    name: Doctoral consortium
-    text: A paper by a doctoral student on their own research, written for discussion at the symposium.
-submissionNote: The submission site, the template, and the page limits will be published here.
+    name: Doctoral Consortium papers
+    length: Up to 5 pages + references + 1-page appendix
+    text: "The submitted paper must be singly authored by a PhD student. If accepted, it will be presented during the Doctoral Consortium session. The 1-page appendix should describe the benefits that would be obtained by attending the doctoral symposium, including:"
+    requirements:
+      - A statement by the student saying why s/he wants to attend the Doctoral Symposium.
+      - A statement by their advisor saying how the student would benefit by attending the Doctoral Symposium.
+      - Advisors should also specifically state whether the student has written, or is close to completing, a thesis proposal (or equivalent) and when they expect the student would defend their dissertation if they progress at a typical rate.
+submissionNote: Authors can submit and update submissions through the CMT system.
+# Finché submissionUrl è vuoto compare submissionPending;
+# quando inserisci l'indirizzo compare il pulsante "Submit a paper".
+submissionPending: The submission link will be announced.
 submissionUrl: ""
-proceedings: The venue of the proceedings will be published here.

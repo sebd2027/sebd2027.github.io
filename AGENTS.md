@@ -6,8 +6,9 @@ Sito statico di consultazione per il 35th Symposium on Advanced Database Systems
 
 Stessa struttura informativa di sebd2026.dii.univpm.it (solo la struttura: non copiare codice, testi o immagini):
 
-- `/` Home: hero (nome, edizione, date, luogo), About, Important dates, anteprima della sede, anteprima di Otranto, Supported by
-- `/call-for-papers`, `/important-dates`, `/committees`, `/keynotes`, `/program`, `/registration`
+- `/` Home: hero (nome, edizione, date, luogo), About, Important dates, anteprima della sede, anteprima di Otranto, Organized by (loghi degli organizzatori)
+- `/call-for-papers` temi, istruzioni di submission, atti e, in fondo, Important dates (non esiste una pagina separata per le date)
+- `/committees`, `/keynotes`, `/program`, `/registration`
 - `/venue` Basiliani Hotel SPA: foto, indirizzo, descrizione, pulsante "Get directions", come arrivare (aereo, treno, auto)
 - `/otranto` la città: centro storico, Cattedrale e mosaico pavimentale, Castello Aragonese, Laghi Alimini, dintorni (Lecce)
 - `/accommodation` eventuali convenzioni

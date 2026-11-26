@@ -1,10 +1,12 @@
+# logo è il nome di un file in src/assets/logos/.
 - id: organizer
   label: Organized by
   members:
-    - id: organizer-1
-      name: To be announced
-- id: supporter
-  label: Supported by
-  members:
-    - id: supporter-1
-      name: To be announced
+    - id: icar-cnr
+      name: ICAR-CNR, Institute for High Performance Computing and Networking
+      logo: icar-cnr.png
+      url: https://www.icar.cnr.it/
+    - id: uniba
+      name: University of Bari Aldo Moro
+      logo: uniba.png
+      url: https://www.uniba.it/it/

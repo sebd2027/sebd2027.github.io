@@ -4,12 +4,6 @@ import { deadlineStatus } from "../lib/dates";
 import { formatDay } from "../lib/format";
 import Tessera from "./Tessera.astro";
 
-interface Props {
-	details?: boolean;
-}
-
-const { details = false } = Astro.props;
-
 const statusLabel = {
 	past: "Past deadline",
 	soon: "Within 14 days",
@@ -30,7 +24,6 @@ const statusLabel = {
 							{item.label}
 							{status !== "soon" && <span class="sr-only">. {statusLabel[status]}</span>}
 						</p>
-						{details && <p class="deadline-detail">{item.detail}</p>}
 						{status === "soon" && <p class="text-sm text-accent">{statusLabel[status]}</p>}
 					</div>
 				</li>

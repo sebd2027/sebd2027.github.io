@@ -24,7 +24,7 @@ const navLinkSchema = z.strictObject({
 
 const navGroupSchema = z.strictObject({
 	label: z.string().min(1),
-	items: z.array(navLinkSchema).min(2),
+	items: z.array(navLinkSchema).min(1),
 });
 
 const navigationEntrySchema = z.union([navLinkSchema, navGroupSchema]);
@@ -56,7 +56,6 @@ const datesSchema = z.array(
 		id: z.string().min(1),
 		label: z.string().min(1),
 		date: isoDate,
-		detail: z.string().min(1),
 	}),
 );
 
@@ -86,6 +85,8 @@ const sponsorsSchema = z.array(
 			z.strictObject({
 				id: z.string().min(1),
 				name: z.string().min(1),
+				logo: z.string().min(1),
+				url: z.string().url(),
 			}),
 		).min(1),
 	}),
@@ -114,19 +115,23 @@ const venueSchema = z.strictObject({
 const optionalUrl = z.union([z.literal(""), z.string().url()]);
 
 const callSchema = z.strictObject({
+	topicsIntro: z.string().min(1),
 	topics: z.array(z.string().min(1)).min(1),
+	submissionIntro: z.string().min(1),
 	tracks: z
 		.array(
 			z.strictObject({
 				id: z.string().min(1),
 				name: z.string().min(1),
+				length: z.string().min(1),
 				text: z.string().min(1),
+				requirements: z.array(z.string().min(1)).min(1).optional(),
 			}),
 		)
 		.min(1),
 	submissionNote: z.string().min(1),
+	submissionPending: z.string().min(1),
 	submissionUrl: optionalUrl,
-	proceedings: z.string().min(1),
 });
 
 const registrationSchema = z.strictObject({

@@ -2,4 +2,4 @@
 title: Call for papers
 ---
 
-Papers present new work on database systems and on the applications built on them. Submissions from universities and from companies are welcome.
+The Symposium on Advanced Database Systems (SEBD) is a major series of annual events of the Italian database research community, conceived as a gathering forum to meet, discuss and exchange experiences among all those who are interested in database systems and in all their broad range of applications.

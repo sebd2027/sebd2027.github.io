@@ -575,11 +575,6 @@
 		color: var(--brand-inchiostro);
 	}
 
-	.cover .btn-outlined {
-		border-color: #fff;
-		color: #fff;
-	}
-
 	.tessera-seam {
 		overflow: hidden;
 		padding: 0.85rem 0;
@@ -625,6 +620,48 @@
 	.home-support {
 		display: grid;
 		gap: 2.5rem;
+		margin-top: 3.25rem;
+	}
+
+	.home-support h2 {
+		text-align: center;
+	}
+
+	/* I loghi hanno testi blu scuro: il fondo resta chiaro anche nel tema scuro. */
+	.logo-list {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		align-items: stretch;
+		gap: 1.5rem;
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+
+	.logo-list li {
+		display: flex;
+		flex: 0 1 18rem;
+	}
+
+	/* Un riquadro per ente, così i due loghi restano distinti. */
+	.logo-card {
+		display: flex;
+		flex: 1;
+		align-items: center;
+		justify-content: center;
+		min-height: 8rem;
+		padding: 1.25rem;
+		border: 1px solid var(--md-sys-color-outline-variant);
+		border-radius: 1rem;
+		background: #fff;
+		color: var(--brand-inchiostro);
+	}
+
+	.logo-list img {
+		display: block;
+		max-width: 100%;
+		height: auto;
 	}
 
 	.photo-credit-wrap {
@@ -742,6 +779,28 @@
 		font-size: 1.2rem;
 	}
 
+	.fact .fact-meta {
+		margin-bottom: 0.3rem;
+		color: var(--md-sys-color-on-surface-variant);
+	}
+
+	.fact .fact-meta + p {
+		margin-top: 0;
+	}
+
+	.page-body .list-intro {
+		margin-bottom: 1rem;
+	}
+
+	.fact-list {
+		margin-top: 0.5rem;
+	}
+
+	/* Il titolo non deve finire sotto la barra in alto quando si arriva da un link. */
+	.anchor-section {
+		scroll-margin-top: 5rem;
+	}
+
 	.person-list,
 	.day-list {
 		list-style: none;
@@ -759,8 +818,7 @@
 		line-height: 1.3;
 	}
 
-	.person-meta,
-	.deadline-detail {
+	.person-meta {
 		margin: 0.15rem 0 0;
 		color: var(--md-sys-color-on-surface-variant);
 	}

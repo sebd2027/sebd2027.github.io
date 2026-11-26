@@ -8,6 +8,7 @@ import { conference, sponsors, venue } from "../data";
 import { Content as About } from "../content/about.md";
 import { frontmatter as otranto } from "../content/otranto.md";
 import { brandLabel, conferenceName, formatPlace, formatRange } from "../lib/format";
+import { logoImage } from "../lib/logos";
 import { sitePath } from "../lib/paths";
 import BaseLayout from "../layouts/BaseLayout.astro";
 
@@ -45,9 +46,7 @@ const lead = `${name} meets in ${venue.address.city}, ${venue.address.region}, a
 			<p class="date-line">{when}</p>
 			<p class="cover-place">{venue.name}, {place}</p>
 			<div class="cover-actions">
-				<a class="btn btn-filled state-layer" href={sitePath("call-for-papers")}>Call for papers</a>
-				<a class="btn btn-outlined state-layer" href={sitePath("important-dates")}>Important dates</a>
-			</div>
+				<a class="btn btn-filled state-layer" href={sitePath("call-for-papers")}>Call for papers</a>			</div>
 		</div>
 	</section>
 
@@ -69,19 +68,19 @@ const lead = `${name} meets in ${venue.address.city}, ${venue.address.region}, a
 
 		<section class="home-dates" aria-labelledby="dates-title">
 			<h2 id="dates-title">Important dates</h2>
-			<DeadlineList />
-			<a class="btn btn-text state-layer mt-6" href={sitePath("important-dates")}>All important dates</a>
-		</section>
+			<DeadlineList />		</section>
 
-		<section class="home-support" aria-label="Support">
+		<section class="home-support" aria-label="Organizers">
 			{
 				sponsors.map((group) => (
 					<div>
 						<h2>{group.label}</h2>
-						<ul class="m-0 list-none p-0">
+						<ul class="logo-list">
 							{group.members.map((member) => (
 								<li>
-									<p>{member.name}</p>
+									<a class="logo-card state-layer" href={member.url} target="_blank" rel="noopener noreferrer">
+										<Image src={logoImage(member.logo)} alt={member.name} height={80} densities={[1, 2]} />
+									</a>
 								</li>
 							))}
 						</ul>

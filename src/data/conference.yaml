@@ -16,8 +16,6 @@ navigation:
     items:
       - label: Call for papers
         href: call-for-papers
-      - label: Important dates
-        href: important-dates
   - label: Keynotes
     href: keynotes
   - label: Program
