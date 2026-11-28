@@ -130,6 +130,7 @@ const callSchema = z.strictObject({
 		)
 		.min(1),
 	submissionNote: z.string().min(1),
+	cmtAcknowledgment: z.string().min(1),
 	submissionPending: z.string().min(1),
 	submissionUrl: optionalUrl,
 });

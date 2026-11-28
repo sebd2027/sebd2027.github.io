@@ -43,18 +43,20 @@ const place = `${venue.name}, ${formatPlace(venue.address)}`;
 					</div>
 				))
 			}
-			<p class="page-action">{call.submissionNote}</p>
+			<p class="page-action">
+				{call.submissionNote}
+				{!call.submissionUrl && ` ${call.submissionPending}`}
+			</p>
 			{
-				call.submissionUrl ? (
+				call.submissionUrl && (
 					<p class="page-action">
 						<a class="btn btn-filled state-layer" href={call.submissionUrl} target="_blank" rel="noopener noreferrer">
 							Submit a paper
 						</a>
 					</p>
-				) : (
-					<p>{call.submissionPending}</p>
 				)
 			}
+			<p class="mt-4">{call.cmtAcknowledgment}</p>
 			<div class="page-action">
 				<Submission />
 			</div>

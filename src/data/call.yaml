@@ -47,6 +47,7 @@ tracks:
       - A statement by their advisor saying how the student would benefit by attending the Doctoral Symposium.
       - Advisors should also specifically state whether the student has written, or is close to completing, a thesis proposal (or equivalent) and when they expect the student would defend their dissertation if they progress at a typical rate.
 submissionNote: Authors can submit and update submissions through the CMT system.
+cmtAcknowledgment: The Microsoft CMT service has been used for managing the peer-reviewing process for this conference. This service was provided for free by Microsoft and they bore all expenses, including costs for Azure cloud services as well as for software development and support.
 # Finché submissionUrl è vuoto compare submissionPending;
 # quando inserisci l'indirizzo compare il pulsante "Submit a paper".
 submissionPending: The submission link will be announced.

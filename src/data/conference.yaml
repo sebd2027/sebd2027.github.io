@@ -12,10 +12,8 @@ summary: Dates, calls, and travel notes for the SEBD symposium in Otranto.
 navigation:
   - label: Home
     href: ""
-  - label: Calls
-    items:
-      - label: Call for papers
-        href: call-for-papers
+  - label: Call for papers
+    href: call-for-papers
   - label: Keynotes
     href: keynotes
   - label: Program
