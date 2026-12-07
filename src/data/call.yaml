@@ -51,4 +51,4 @@ cmtAcknowledgment: The Microsoft CMT service was used for managing the peer-revi
 # Finché submissionUrl è vuoto compare submissionPending;
 # quando inserisci l'indirizzo compare il pulsante "Submit a paper".
 submissionPending: The submission link will be announced.
-submissionUrl: ""
+submissionUrl: "https://cmt3.research.microsoft.com/SEBD2027/Submission/Index"
